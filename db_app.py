@@ -145,9 +145,8 @@ def delete_record(db: DatabaseManager, table: str, record_id: int):
     db.conn.commit()
 
 
-# --------------------------------------------
+
 #  CSV LOADING WITHOUT PANDAS
-# --------------------------------------------
 def load_csv_to_table(db: DatabaseManager, csv_path: str, table: str, if_exists="append"):
     if not os.path.exists(csv_path):
         return
