@@ -1,0 +1,2 @@
+alice:$2b$12$IWH8jAuOBQAnQjV3eeH1EO8vXnZz5QE5q3SNYuiRl0Itly/SAM4je:student
+bob:$2b$12$.e3TZeMh5dMoctVt4eipJe5ks/tg.mhuu9q7rYZhLn/p0Pkc3B1bK:admin
