@@ -43,9 +43,9 @@ def setup():
     seed_csv_data()
 
 
-# -----------------------------------------------------
+# 
 #  ROLE PROTECTION FUNCTION  ← REQUIRED BY OTHER DASHES
-# -----------------------------------------------------
+# 
 def protected_page(required_roles):
     """
     Prevents unauthorized users from accessing a dashboard.
