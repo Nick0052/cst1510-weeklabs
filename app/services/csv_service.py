@@ -7,7 +7,7 @@ from pathlib import Path
 DATA_DIR = (Path(__file__).resolve().parent.parent.parent / "DATA").resolve()
 
 
-# ========== FILE LOAD & SAVE ==========
+#  FILE LOAD & SAVE 
 def load_csv(filename: str):
     """
     Load a CSV from the DATA directory.
@@ -34,7 +34,7 @@ def save_csv(filename: str, df: pd.DataFrame):
     df.to_csv(file_path, index=False)
 
 
-# ========== CRUD OPERATIONS ==========
+#  CRUD OPERATIONS 
 def append_row(filename: str, row_data: dict):
     df = load_csv(filename)
     df = pd.concat([df, pd.DataFrame([row_data])], ignore_index=True)
@@ -67,3 +67,4 @@ def list_csv_files():
     if not DATA_DIR.exists():
         return []
     return [f.name for f in DATA_DIR.glob("*.csv")]
+
