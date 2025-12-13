@@ -9,9 +9,9 @@ def cyber_dashboard():
     st.header("Cybersecurity Dashboard")
     st.write("Phishing spike detection, incident list and CRUD.")
 
-    # -----------------------------
+    # 
     # SECTION 1 — DATABASE CRUD ONLY
-    # -----------------------------
+    # 
     st.subheader("🗂 Incident Database (app.data.incidents)")
 
     # Insert form
@@ -59,9 +59,9 @@ def cyber_dashboard():
 
             st.success("Updated incidents in database")
 
-        # ------------------------------------
+        # 
         # KPIs
-        # ------------------------------------
+        # 
         st.subheader("📊 KPIs")
         open_count = len(df[df["status"] == "Open"])
         closed_count = len(df[df["status"] == "Closed"])
@@ -69,9 +69,9 @@ def cyber_dashboard():
         st.metric("Open incidents", open_count)
         st.metric("Closed incidents", closed_count)
 
-        # ------------------------------------
+        # 
         # SAFE TIME SERIES
-        # ------------------------------------
+        # 
         ts = df.copy()
 
         if "opened_at" not in ts.columns:
